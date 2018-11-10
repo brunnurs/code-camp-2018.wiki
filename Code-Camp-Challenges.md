@@ -1,5 +1,3 @@
-A.I. Code-Camp Challenges
-
 Die Code-Camp Challenges lassen sich grob in drei Kategorien unterscheiden. Die Schwierigkeitsgrade beziehen sich auf deine Vorkenntnisse in Machine Learning:	
 
 * Mit existierenden A.I. Services Produkte designen und umsetzen (**easy**)
@@ -8,7 +6,7 @@ Die Code-Camp Challenges lassen sich grob in drei Kategorien unterscheiden. Die 
 
 * Mittels 	ausgewählter Tutorials einen Einblick in die Welt von Machine-Learning & Deep Learning bekommen (**easy** bis **medium**)
 
-# Mit existierenden A.I. Services Produkte designen und umsetzen
+## Mit existierenden A.I. Services Produkte designen und umsetzen
 
 #### Liveness Detection mittels Face-Recognition
 
@@ -20,11 +18,10 @@ Als Erweiterung weitere Sicherheitsprüfungen (z.B. Texture-Detection) hinzufüg
 
 *Background*: Liveness Detection ist ein zentraler Bestandteil der automatisierten Online Identification. Alternative Technologien wären z.B. Eye tracking, texture detection.
 
-*Links*:	[https://www.bioid.com/liveness-detection](https://www.bioid.com/liveness-detection) 
-
-	[https://azure.microsoft.com/en-us/services/cognitive-services/face](https://azure.microsoft.com/en-us/services/cognitive-services/face) 
-
-	[https://aws.amazon.com/rekognition](https://aws.amazon.com/rekognition) 
+*Links*:	
+* [https://www.bioid.com/liveness-detection](https://www.bioid.com/liveness-detection) 
+* [https://azure.microsoft.com/en-us/services/cognitive-services/face](https://azure.microsoft.com/en-us/services/cognitive-services/face) 
+* [https://aws.amazon.com/rekognition](https://aws.amazon.com/rekognition) 
 
 #### Face Comparison zwischen Pass/ID und Selfie
 
@@ -34,9 +31,9 @@ Als Erweiterung weitere Sicherheitsprüfungen (z.B. Texture-Detection) hinzufüg
 
 Identification.
 
-*Links*:	[https://azure.microsoft.com/en-us/services/cognitive-services/face/](https://azure.microsoft.com/en-us/services/cognitive-services/face/) 
-
-	[https://aws.amazon.com/rekognition/](https://aws.amazon.com/rekognition/)  (Face Comparison)
+*Links*:	
+* [https://azure.microsoft.com/en-us/services/cognitive-services/face/](https://azure.microsoft.com/en-us/services/cognitive-services/face/) 
+* [https://aws.amazon.com/rekognition/](https://aws.amazon.com/rekognition/)  (Für Face Comparison)
 
 #### Lässt sich die Channel-Suite in Zukunft mit Voice bedienen?
 
@@ -44,11 +41,10 @@ Identification.
 
 *Background*: Voice-Assistents wie Google Assistant, Alexa, etc. sind auf dem Vormarsch. Wie gut lassen sich diese User Interfaces mit der Channel-Suite vereinbaren?
 
-*Links*: 	[https://cloud.google.com/speech-to-text/](https://cloud.google.com/speech-to-text/) 
-
-	[https://azure.microsoft.com/en-us/services/cognitive-services/speech/](https://azure.microsoft.com/en-us/services/cognitive-services/speech/) 
-
-	[https://aws.amazon.com/transcribe/](https://aws.amazon.com/transcribe/) 
+*Links*: 	
+* [https://cloud.google.com/speech-to-text/](https://cloud.google.com/speech-to-text/) 
+* [https://azure.microsoft.com/en-us/services/cognitive-services/speech/](https://azure.microsoft.com/en-us/services/cognitive-services/speech/) 
+* [https://aws.amazon.com/transcribe/](https://aws.amazon.com/transcribe/) 
 
 #### Wie brauchbar sind Speech-to-Text API’s in Deutsch/Schweizerdeutsch?
 
@@ -56,17 +52,14 @@ Identification.
 
 *Background*: Für das automatisierte Onboarding eines Kunden ist ein audiovisueller Teil notwendig. Dabei muss ein Kunde z.B. seinen Namen oder seine Adresse aussprechen. Ist Speech-to-Text bereits ready für schweizer Namen/Adressen?
 
-*Links*: 	[https://cloud.google.com/speech-to-text/](https://cloud.google.com/speech-to-text/) 
+*Links*: 	
+* [https://cloud.google.com/speech-to-text/](https://cloud.google.com/speech-to-text/) 
+* [https://azure.microsoft.com/en-us/services/cognitive-services/speech/](https://azure.microsoft.com/en-us/services/cognitive-services/speech/) 
+* [https://aws.amazon.com/transcribe/](https://aws.amazon.com/transcribe/) 
+* [https://www.youtube.com/watch?v=qaqEOR8jGOA&t=](https://www.youtube.com/watch?v=qaqEOR8jGOA&t=) 
+* [https://spitch.ch/de](https://spitch.ch/de) 
 
-	[https://azure.microsoft.com/en-us/services/cognitive-services/speech/](https://azure.microsoft.com/en-us/services/cognitive-services/speech/) 
-
-	[https://aws.amazon.com/transcribe/](https://aws.amazon.com/transcribe/) 
-
-	[https://www.youtube.com/watch?v=qaqEOR8jGOA&t=](https://www.youtube.com/watch?v=qaqEOR8jGOA&t=) 
-
-	[https://spitch.ch/de](https://spitch.ch/de) 
-
-# Eigene A.I. Modelle für "echte" Probleme designen & trainieren
+## Eigene A.I. Modelle für "echte" Probleme designen & trainieren
 
 #### Art at Work 2.0 - Kunst generieren mit A.I.
 
@@ -76,9 +69,9 @@ Identification.
 
 *Technologie*: Generative-Approaches (GAN, CycleGAN),
 
-*Links*: 	[https://towardsdatascience.com/gangogh-creating-art-with-gans-8d087d8f74a1](https://towardsdatascience.com/gangogh-creating-art-with-gans-8d087d8f74a1) 
-
-	[https://github.com/junyanz/CycleGAN](https://github.com/junyanz/CycleGAN) 
+*Links*: 	
+* [https://towardsdatascience.com/gangogh-creating-art-with-gans-8d087d8f74a1](https://towardsdatascience.com/gangogh-creating-art-with-gans-8d087d8f74a1) 
+* [https://github.com/junyanz/CycleGAN](https://github.com/junyanz/CycleGAN) 
 
 #### Fake passport detection anhand von Schriftarten/Fonts
 
@@ -88,13 +81,11 @@ Identification.
 
 *Technologie*: Convolutional Neural Networks (CNN), Transfer-Learning, Auto-Encoder
 
-*Links*: 	[http://cs231n.github.io/convolutional-networks/](http://cs231n.github.io/convolutional-networks/) 
-
-	[https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/](https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/) 
-
-	[https://machinelearningmastery.com/transfer-learning-for-deep-learning/](https://machinelearningmastery.com/transfer-learning-for-deep-learning/),
-
-[https://www.quora.com/How-do-I-know-if-a-passport-is-fake-from-a-photo-of-the-page](https://www.quora.com/How-do-I-know-if-a-passport-is-fake-from-a-photo-of-the-page)
+*Links*:
+* [http://cs231n.github.io/convolutional-networks/](http://cs231n.github.io/convolutional-networks/) 
+* [https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/](https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/) 
+* [https://machinelearningmastery.com/transfer-learning-for-deep-learning/](https://machinelearningmastery.com/transfer-learning-for-deep-learning/),
+* [https://www.quora.com/How-do-I-know-if-a-passport-is-fake-from-a-photo-of-the-page](https://www.quora.com/How-do-I-know-if-a-passport-is-fake-from-a-photo-of-the-page)
 
 #### Fake passport detection anhand von Hologrammen/Kippeffekten
 
@@ -105,16 +96,10 @@ Identification.
 *Technologie*: Recurrent Neural Networks (RNN), Convolutional Neural Networks (CNN), Transfer-Learning, Mobile Development (Android/iOS)
 
 *Links*:
-
-[https://regulaforensics.com/en/pressroom/news/sixty-seven-years-of-passport-design-features-the-evolution-of-the-federal-german-passport/](https://regulaforensics.com/en/pressroom/news/sixty-seven-years-of-passport-design-features-the-evolution-of-the-federal-german-passport/)
-
-[https://www.consilium.europa.eu/prado/de/CHE-BO-01003/image-132217.html](https://www.consilium.europa.eu/prado/de/CHE-BO-01003/image-132217.html) 
-
-[http://cs231n.github.io/convolutional-networks/](http://cs231n.github.io/convolutional-networks/) 
-
-	[https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/](https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/) 
-
-	[https://machinelearningmastery.com/transfer-learning-for-deep-learning/](https://machinelearningmastery.com/transfer-learning-for-deep-learning/) 
+* [https://regulaforensics.com/en/pressroom/news/sixty-seven-years-of-passport-design-features-the-evolution-of-the-federal-german-passport/](https://regulaforensics.com/en/pressroom/news/sixty-seven-years-of-passport-design-features-the-evolution-of-the-federal-german-passport/)
+* [https://www.consilium.europa.eu/prado/de/CHE-BO-01003/image-132217.html](https://www.consilium.europa.eu/prado/de/CHE-BO-01003/image-132217.html) 
+* [http://cs231n.github.io/convolutional-networks/](http://cs231n.github.io/convolutional-networks/) [https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/](https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/) 
+* [https://machinelearningmastery.com/transfer-learning-for-deep-learning/](https://machinelearningmastery.com/transfer-learning-for-deep-learning/) 
 
 #### UI-Testing Bot
 
@@ -124,14 +109,10 @@ Identification.
 
 *Technologie*: Reinforcement Learning, Monte Carlo Sampling , Temporal difference learning, Deep Q-Learning
 
-*Links*: 	[https://becominghuman.ai/lets-build-an-atari-ai-part-0-intro-to-rl-9b2c5336e0ec](https://becominghuman.ai/lets-build-an-atari-ai-part-0-intro-to-rl-9b2c5336e0ec) 
-
-	[http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html) 
-
-	[https://drive.google.com/file/d/1opPSz5AZ_kVa1uWOdOiveNiBFiEOHjkG](https://drive.google.com/file/d/1opPSz5AZ_kVa1uWOdOiveNiBFiEOHjkG)  
-
-(Book Richard Sutton)
-
+*Links*: 
+* [https://becominghuman.ai/lets-build-an-atari-ai-part-0-intro-to-rl-9b2c5336e0ec](https://becominghuman.ai/lets-build-an-atari-ai-part-0-intro-to-rl-9b2c5336e0ec)
+* [http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html)
+* [Book Richard Sutton - the holy bible in Reinforcement Learning](https://drive.google.com/file/d/1opPSz5AZ_kVa1uWOdOiveNiBFiEOHjkG)
 	
 
 #### Identity-Theft in der Channel-Suite detektieren
@@ -146,9 +127,9 @@ Identification.
 
 *Technologie*: Timeseries Prediction,  RNN, ARIMA
 
-*Links*: 	[https://www.youtube.com/watch?v=7vunJlqLZok](https://www.youtube.com/watch?v=7vunJlqLZok) 	
-
-	[https://www.youtube.com/watch?v=ftMq5ps503w](https://www.youtube.com/watch?v=ftMq5ps503w) 
+*Links*:
+* [https://www.youtube.com/watch?v=7vunJlqLZok](https://www.youtube.com/watch?v=7vunJlqLZok)
+* [https://www.youtube.com/watch?v=ftMq5ps503w](https://www.youtube.com/watch?v=ftMq5ps503w) 
 
 #### Aus Design-Mockups Frontend-Code generieren?
 
@@ -156,13 +137,12 @@ Identification.
 
 *Technologie*: Deeplearning, RNN, CNN
 
-*Links*: 	[https://www.youtube.com/watch?v=pqKeXkhFA3I](https://www.youtube.com/watch?v=pqKeXkhFA3I) 
+*Links*:
+* [https://www.youtube.com/watch?v=pqKeXkhFA3I](https://www.youtube.com/watch?v=pqKeXkhFA3I) 
+* [https://github.com/tonybeltramelli/pix2code](https://github.com/tonybeltramelli/pix2code) 
+* [https://arxiv.org/pdf/1705.07962.pdf](https://arxiv.org/pdf/1705.07962.pdf) 
 
-	[https://github.com/tonybeltramelli/pix2code](https://github.com/tonybeltramelli/pix2code) 
-
-	[https://arxiv.org/pdf/1705.07962.pdf](https://arxiv.org/pdf/1705.07962.pdf) 
-
-# A.I. / Machine-Learning Tutorials
+## A.I. / Machine-Learning Tutorials
 
 #### Placeholder: Amazon (AWS) Tutorials/Vorträge
 
@@ -188,7 +168,8 @@ Das Tutorial startet mit plain Python-Code, verwendet dann die berühmte sklearn
 
 *Technologie*: Logistic Regression, Neural Networks, Hidden Layers, Sklern, Tensorflow, Keras
 
-*Links*: 	[https://www.kaggle.com/kanncaa1/deep-learning-tutorial-for-beginners](https://www.kaggle.com/kanncaa1/deep-learning-tutorial-for-beginners) 
+*Links*: 	
+* [https://www.kaggle.com/kanncaa1/deep-learning-tutorial-for-beginners](https://www.kaggle.com/kanncaa1/deep-learning-tutorial-for-beginners) 
 
 #### Reinforcement Learning mit Atari Breakout
 
@@ -198,7 +179,8 @@ In diesem sehr angewandten Tutorial lernst du nicht nur die theoretischen Basics
 
 *Technologie*: Reinforcement Learning, Deep Learning, Convolutional Neural Networks
 
-*Links*: 	[https://becominghuman.ai/lets-build-an-atari-ai-part-0-intro-to-rl-9b2c5336e0ec](https://becominghuman.ai/lets-build-an-atari-ai-part-0-intro-to-rl-9b2c5336e0ec) 
+*Links*:
+* [https://becominghuman.ai/lets-build-an-atari-ai-part-0-intro-to-rl-9b2c5336e0ec](https://becominghuman.ai/lets-build-an-atari-ai-part-0-intro-to-rl-9b2c5336e0ec) 
 
 #### The statistical Approach: Machine Learning / Data Analysis mit R
 
