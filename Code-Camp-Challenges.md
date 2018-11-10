@@ -144,9 +144,12 @@ Identification.
 
 ## A.I. / Machine-Learning Tutorials
 
-#### Placeholder: Amazon (AWS) Tutorials/Vorträge
+#### Gute Machine Learning / Deep Learning Tutorials und Lehrgänge (zeitlich teilweise anspruchsvoll)
+* https://www.coursera.org/learn/machine-learning
+* https://www.pluralsight.com/courses/python-understanding-machine-learning
+* https://developers.google.com/machine-learning/crash-course/
+* https://eu.udacity.com/course/intro-to-machine-learning--ud120
 
-*Der Amazon-Immersion Day wird im Vorfeld des Code-Camps in Form einer Academy durchgeführt.*
 
 #### Machine-Learning from Scratch: Ein Tutorial ohne Libraries und Tools
 
@@ -156,7 +159,8 @@ In diesem Tool entwickelst du die simpleste Form des Machine-Learnings, Linear R
 
 *Technologie*: Machine-Learning, Optimization, Gradient Descend, Loss-Function
 
-*Links*: 	TODO: Add PDF
+*Links*:
+* [tutorials/machine-learning-from-scratch/P02_MachineLearningFromScratch.pdf](https://github.com/brunnurs/code-camp-2018/blob/master/tutorials/machine-learning-from-scratch/P02_MachineLearningFromScratch.pdf)
 
 #### Deep Learning for Beginners
 
@@ -190,4 +194,5 @@ Falls dir die Umgebung gefällt, kannst du dich an diversen Algorithmen (Logisti
 
 *Technologie*: R, Rstudio, Linear Regression, Logistic Regression, Decision Tree, Random Forests, Timeseries-Analysis
 
-*Links*: 	TODO: Add PDF
+*Links*:
+[Linear Regression (Start Chapter 4, Page 92)](https://github.com/brunnurs/code-camp-2018/blob/master/tutorials/statistical-approach/predictive_modeling_notes.pdf)
