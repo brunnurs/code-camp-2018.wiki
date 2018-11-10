@@ -1,3 +1,5 @@
 This Wiki contains all information for the upcoming code camp.
 
-You are looking for the [challenges](Code-Camp-Challenges)?
+* Are you looking for the [challenges](Code-Camp-Challenges)?
+
+* Do you wanna use the powerful [AWS cloud machine](AWS-cloud-(for-additional-computation-power) ) to train your model?
