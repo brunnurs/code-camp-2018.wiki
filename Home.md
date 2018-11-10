@@ -1,1 +1,1 @@
-Welcome to the code-camp-2018 wiki!
+This Wiki will contain all information for the upcoming code camp. Have a look at the Page-Overview.
