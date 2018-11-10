@@ -1,6 +1,6 @@
 ### EC2 details
 
-The ec2 machine contains the following hardware: 
+The ec2 machine provides the following hardware: 
 * GPU card: NVIDIA Tesla K80 
 * Total GPUs: 2 x Kepler	
 * CUDA cores: 4992	
