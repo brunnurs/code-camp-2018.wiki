@@ -195,4 +195,4 @@ Falls dir die Umgebung gefällt, kannst du dich an diversen Algorithmen (Logisti
 *Technologie*: R, Rstudio, Linear Regression, Logistic Regression, Decision Tree, Random Forests, Timeseries-Analysis
 
 *Links*:
-[Linear Regression (Start Chapter 4, Page 92)](https://github.com/brunnurs/code-camp-2018/blob/master/tutorials/statistical-approach/predictive_modeling_notes.pdf)
+* [A Statistical Approach to Machine Learning. Linear Regression starts in Chapter 4, Page 92)](https://github.com/brunnurs/code-camp-2018/blob/master/tutorials/statistical-approach/predictive_modeling_notes.pdf)
