@@ -1,1 +1,3 @@
-This Wiki contains all information for the upcoming code camp. Have a look at the Page-Overview.
+This Wiki contains all information for the upcoming code camp.
+
+You are looking for the [challenges](Challenges)?
