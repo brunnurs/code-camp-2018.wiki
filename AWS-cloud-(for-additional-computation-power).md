@@ -19,7 +19,8 @@ Currently the profile _TensorFlow(+Keras2) with Python3 (CUDA 9.0 and Intel MKL-
 * Use scp: `scp -r -i "~/.ssh/Codecamp.pem" local_folder ubuntu@ec2-35-159-19-241.eu-central-1.compute.amazonaws.com:/home/ubuntu/projects/your_project_folder/`
 
 ## How to run plain python code?
-* Login via ssh and run any python script by `python your_file_.py`. The python version is 3.6 and the command is configured with all necessary frameworks (Tensorflow, Keras)
+* Login via ssh and activate the right anaconda environment `source activate tensorflow_p36`
+* Run any python script by `python your_file_.py`. The python version is 3.6 and the command is configured with all necessary frameworks (Tensorflow, Keras)
 
 ## How to run a Jupiter notebook?
 * Login via ssh, navigate to your folder and run `jupyter notebook`. We configured Jupiter Notebook to be accessible form outside, so you can just open your browser and access [http://ec2-35-159-19-241.eu-central-1.compute.amazonaws.com:8888/](http://ec2-35-159-19-241.eu-central-1.compute.amazonaws.com:8888/)
