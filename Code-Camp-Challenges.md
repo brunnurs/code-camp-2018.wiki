@@ -121,6 +121,32 @@ Identification.
 
 *Technologie*: Anomaly-Detection, User-Klassifizierung, Deep Neural Networks, Auto-Encoders
 
+#### Fraud detection für Credit Transaction Data
+
+*Ziel*: Das Erkennen von fraudulent Transactions mit Hilfe von Machine Learning liefert sehr hohe Genauigkeit im vergleich mit herkömmlichen, rule-based Systemen. Das Problem kann entweder als Supervised Learning (Klassizifierung mit massive imbalanced Klassen) oder als Unsupervised Problem (Anomaly Detection) angegangen werden.  
+
+*Technologie*: Anomaly-Detection, Klassifizierung mit imbalanced Classes, Deep Neural Networks, Auto-Encoders, Clustering, t-SNE
+
+*Links*:  
+* [https://www.kaggle.com/janiobachmann/credit-fraud-dealing-with-imbalanced-datasets](https://www.kaggle.com/janiobachmann/credit-fraud-dealing-with-imbalanced-datasets)
+* [https://www.kaggle.com/gpreda/credit-card-fraud-detection-predictive-models](https://www.kaggle.com/gpreda/credit-card-fraud-detection-predictive-models)
+* [https://www.kaggle.com/maneesha96/credit-card-fraud-detection-using-autoencoders](https://www.kaggle.com/maneesha96/credit-card-fraud-detection-using-autoencoders)
+* [https://www.kaggle.com/arjunjoshua/predicting-fraud-in-financial-payment-services](https://www.kaggle.com/arjunjoshua/predicting-fraud-in-financial-payment-services)
+* [https://medium.com/swlh/anomaly-detection-using-rapidminer-and-python-9a83508460a5](https://medium.com/swlh/anomaly-detection-using-rapidminer-and-python-9a83508460a5) 
+
+#### Exploratory Data Analysis (EDA) auf Credit Transaction Data
+
+*Ziel*: Datenbestände, speziell Credit Transaction Data, enthalten of wertvolle Insights die mit Hilfe von Data Science aufgespürt werden können. Die Methoden und Tools werden unter dem Begriff Exploratory Data Analysis (EDA) zusammengefasst und beinhalten unter anderem Datenvisualisierung (Plotting), Dimensionality Reduction (z.B. PCA, t-SNE) und Unsupervised Machine Learning (z.B. Clustering).
+
+*Technologie*: Plotting, Anomaly-Detection, Clustering, t-SNE, PCA
+
+*Links*:  
+[https://towardsdatascience.com/5-quick-and-easy-data-visualizations-in-python-with-code-a2284bae952f](https://towardsdatascience.com/5-quick-and-easy-data-visualizations-in-python-with-code-a2284bae952f)
+* [https://ahmedbesbes.com/how-to-mine-newsfeed-data-and-extract-interactive-insights-in-python.html](https://ahmedbesbes.com/how-to-mine-newsfeed-data-and-extract-interactive-insights-in-python.html)
+* [https://codeburst.io/overview-of-python-data-visualization-tools-e32e1f716d10](https://codeburst.io/overview-of-python-data-visualization-tools-e32e1f716d10)
+* [https://www.kaggle.com/kabure/financial-hedging-eda-interactive-plots](https://www.kaggle.com/kabure/financial-hedging-eda-interactive-plots)
+* [https://www.kaggle.com/gpreda/home-credit-default-risk-extensive-eda](https://www.kaggle.com/gpreda/home-credit-default-risk-extensive-eda)
+
 #### Blockchain-Predictions - Lassen sich Cryptocurrency-Preise voraussagen?
 
 *Ziel*: The good old Question: lassen sich Börsenkurse basierend auf historischen Daten vorhersagen? Konkret soll versucht werden, die Wahrscheinlichkeit von Preisveränderungen bestimmter Cryptocurrencies voraussagen
