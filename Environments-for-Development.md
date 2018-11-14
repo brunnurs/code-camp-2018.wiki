@@ -1,8 +1,7 @@
-# There are several ways to set up an Environment:
+### There are several ways to set up an Environment:
 
 * Set Up your own environment:
 Depending on your needs: [Python based](https://machinelearningmastery.com/setup-python-environment-machine-learning-deep-learning-anaconda/) or work with [R Studio](https://www.rstudio.com/) and download the packages you need.
-
 It is advisable to use [Anaconda](https://www.anaconda.com/distribution/) to manage packages and dependencies.
 
 * Use our [Docker Image](https://github.com/habichta/Dockerfiles/tree/master/Deeplearning) which contains the most important Packages (CPU only, based on Python 3.6). Feel free to modify the Dockerfile.
