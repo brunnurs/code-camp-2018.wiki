@@ -12,18 +12,18 @@ Currently the profile _TensorFlow(+Keras2) with Python3 (CUDA 9.0 and Intel MKL-
 ## How to connect?
 **First make sure the machine is running. As it is charged on a hourly base, we might have shut it down. Approach Arthur/Ursin if you wann use it.**
 1. Get the private key (_Codecamp.pem_) which allows you to connect via SSH and move it to your .ssh directory
-2. Connect via SSH `ssh -i "~/.ssh/Codecamp.pem" ubuntu@ec2-35-159-19-241.eu-central-1.compute.amazonaws.com`
+2. Connect via SSH `ssh -i "~/.ssh/Codecamp.pem" ubuntu@ec2-3-120-126-181.eu-central-1.compute.amazonaws.com`
 
 ## How to get my data/sources on the machine?
 * you might wanna login via ssh and _git pull_ it directly from your github repo - very convenient
-* Use scp: `scp -r -i "~/.ssh/Codecamp.pem" local_folder ubuntu@ec2-35-159-19-241.eu-central-1.compute.amazonaws.com:/home/ubuntu/projects/your_project_folder/`
+* Use scp: `scp -r -i "~/.ssh/Codecamp.pem" local_folder ubuntu@ec2-3-120-126-181.eu-central-1.compute.amazonaws.com:/home/ubuntu/projects/your_project_folder/`
 
 ## How to run plain python code?
 * Login via ssh and activate the right anaconda environment `source activate tensorflow_p36`
 * Run any python script by `python your_file_.py`. The python version is 3.6 and the command is configured with all necessary frameworks (Tensorflow, Keras)
 
 ## How to run a Jupiter notebook?
-* Login via ssh, navigate to your folder and run `jupyter notebook`. We configured Jupiter Notebook to be accessible form outside, so you can just open your browser and access [http://ec2-35-159-19-241.eu-central-1.compute.amazonaws.com:8888/](http://ec2-35-159-19-241.eu-central-1.compute.amazonaws.com:8888/)
+* Login via ssh, navigate to your folder and run `jupyter notebook`. We configured Jupiter Notebook to be accessible form outside, so you can just open your browser and access [http://ec2-3-120-126-181.eu-central-1.compute.amazonaws.com:8888/](http://ec2-3-120-126-181.eu-central-1.compute.amazonaws.com:8888/)
 * You might wann try it out with some pre-installed tutorials (see folder _~/tutorials_)
 
 ***
