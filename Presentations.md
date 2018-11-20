@@ -1,0 +1,2 @@
+* [mozAIrt - Musik generieren mit A.I.](https://prezi.com/urpb3pdjzkv5/mozairt/?utm_campaign=share&utm_medium=copy)
+* [Intelligente Agents mit Reinforcement Learning](https://prezi.com/view/0Ok5MQCf1fmtmu6GqeXZ/)
