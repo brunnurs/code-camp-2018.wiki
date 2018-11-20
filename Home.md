@@ -8,5 +8,5 @@ This Wiki contains all information for the upcoming code camp.
 
 * How to setup a Datascience/ML [Development Environment](Environments-for-Development)?
 
-* Are you looking for the final presentations?
+* Are you looking for the final presentations? [Presentations](Presentations)?
 
